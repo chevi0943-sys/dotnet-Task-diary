@@ -1,5 +1,6 @@
 Event Management System (Full-Stack)
 A complete Full-Stack application for managing calendar events. This project consists of a RESTful Web API backend and a Dynamic Web Frontend.
+<img width="1395" height="829" alt="image" src="https://github.com/user-attachments/assets/74fa5a84-d6d8-4721-8b60-c4ffc7789b64" />
 
 🌟 Key Features
 Interactive Calendar: Visual representation of events using FullCalendar.
