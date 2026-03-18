@@ -1,0 +1,96 @@
+C:\Users\user1\Desktop\dotnet2\dotnet2\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\user1\Desktop\dotnet2\dotnet2\bin\Debug\net8.0\appsettings.json
+C:\Users\user1\Desktop\dotnet2\dotnet2\bin\Debug\net8.0\dotnet2.exe
+C:\Users\user1\Desktop\dotnet2\dotnet2\bin\Debug\net8.0\dotnet2.deps.json
+C:\Users\user1\Desktop\dotnet2\dotnet2\bin\Debug\net8.0\dotnet2.runtimeconfig.json
+C:\Users\user1\Desktop\dotnet2\dotnet2\bin\Debug\net8.0\dotnet2.dll
+C:\Users\user1\Desktop\dotnet2\dotnet2\bin\Debug\net8.0\dotnet2.pdb
+C:\Users\user1\Desktop\dotnet2\dotnet2\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\user1\Desktop\dotnet2\dotnet2\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\user1\Desktop\dotnet2\dotnet2\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\user1\Desktop\dotnet2\dotnet2\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\user1\Desktop\dotnet2\dotnet2\obj\Debug\net8.0\dotnet2.csproj.AssemblyReference.cache
+C:\Users\user1\Desktop\dotnet2\dotnet2\obj\Debug\net8.0\dotnet2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user1\Desktop\dotnet2\dotnet2\obj\Debug\net8.0\dotnet2.AssemblyInfoInputs.cache
+C:\Users\user1\Desktop\dotnet2\dotnet2\obj\Debug\net8.0\dotnet2.AssemblyInfo.cs
+C:\Users\user1\Desktop\dotnet2\dotnet2\obj\Debug\net8.0\dotnet2.csproj.CoreCompileInputs.cache
+C:\Users\user1\Desktop\dotnet2\dotnet2\obj\Debug\net8.0\dotnet2.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\user1\Desktop\dotnet2\dotnet2\obj\Debug\net8.0\dotnet2.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\user1\Desktop\dotnet2\dotnet2\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\user1\Desktop\dotnet2\dotnet2\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\user1\Desktop\dotnet2\dotnet2\obj\Debug\net8.0\staticwebassets\msbuild.dotnet2.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\user1\Desktop\dotnet2\dotnet2\obj\Debug\net8.0\staticwebassets\msbuild.build.dotnet2.props
+C:\Users\user1\Desktop\dotnet2\dotnet2\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.dotnet2.props
+C:\Users\user1\Desktop\dotnet2\dotnet2\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.dotnet2.props
+C:\Users\user1\Desktop\dotnet2\dotnet2\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\user1\Desktop\dotnet2\dotnet2\obj\Debug\net8.0\scopedcss\bundle\dotnet2.styles.css
+C:\Users\user1\Desktop\dotnet2\dotnet2\obj\Debug\net8.0\dotnet2.csproj.Up2Date
+C:\Users\user1\Desktop\dotnet2\dotnet2\obj\Debug\net8.0\dotnet2.dll
+C:\Users\user1\Desktop\dotnet2\dotnet2\obj\Debug\net8.0\refint\dotnet2.dll
+C:\Users\user1\Desktop\dotnet2\dotnet2\obj\Debug\net8.0\dotnet2.pdb
+C:\Users\user1\Desktop\dotnet2\dotnet2\obj\Debug\net8.0\dotnet2.genruntimeconfig.cache
+C:\Users\user1\Desktop\dotnet2\dotnet2\obj\Debug\net8.0\ref\dotnet2.dll
+C:\Users\user1\Desktop\שנה ב'\דוטנט\dotnet2\dotnet2\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\user1\Desktop\שנה ב'\דוטנט\dotnet2\dotnet2\bin\Debug\net8.0\appsettings.json
+C:\Users\user1\Desktop\שנה ב'\דוטנט\dotnet2\dotnet2\bin\Debug\net8.0\dotnet2.exe
+C:\Users\user1\Desktop\שנה ב'\דוטנט\dotnet2\dotnet2\bin\Debug\net8.0\dotnet2.deps.json
+C:\Users\user1\Desktop\שנה ב'\דוטנט\dotnet2\dotnet2\bin\Debug\net8.0\dotnet2.runtimeconfig.json
+C:\Users\user1\Desktop\שנה ב'\דוטנט\dotnet2\dotnet2\bin\Debug\net8.0\dotnet2.dll
+C:\Users\user1\Desktop\שנה ב'\דוטנט\dotnet2\dotnet2\bin\Debug\net8.0\dotnet2.pdb
+C:\Users\user1\Desktop\שנה ב'\דוטנט\dotnet2\dotnet2\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\user1\Desktop\שנה ב'\דוטנט\dotnet2\dotnet2\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\user1\Desktop\שנה ב'\דוטנט\dotnet2\dotnet2\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\user1\Desktop\שנה ב'\דוטנט\dotnet2\dotnet2\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\user1\Desktop\שנה ב'\דוטנט\dotnet2\dotnet2\obj\Debug\net8.0\dotnet2.csproj.AssemblyReference.cache
+C:\Users\user1\Desktop\שנה ב'\דוטנט\dotnet2\dotnet2\obj\Debug\net8.0\dotnet2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user1\Desktop\שנה ב'\דוטנט\dotnet2\dotnet2\obj\Debug\net8.0\dotnet2.AssemblyInfoInputs.cache
+C:\Users\user1\Desktop\שנה ב'\דוטנט\dotnet2\dotnet2\obj\Debug\net8.0\dotnet2.AssemblyInfo.cs
+C:\Users\user1\Desktop\שנה ב'\דוטנט\dotnet2\dotnet2\obj\Debug\net8.0\dotnet2.csproj.CoreCompileInputs.cache
+C:\Users\user1\Desktop\שנה ב'\דוטנט\dotnet2\dotnet2\obj\Debug\net8.0\dotnet2.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\user1\Desktop\שנה ב'\דוטנט\dotnet2\dotnet2\obj\Debug\net8.0\dotnet2.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\user1\Desktop\שנה ב'\דוטנט\dotnet2\dotnet2\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\user1\Desktop\שנה ב'\דוטנט\dotnet2\dotnet2\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\user1\Desktop\שנה ב'\דוטנט\dotnet2\dotnet2\obj\Debug\net8.0\staticwebassets\msbuild.dotnet2.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\user1\Desktop\שנה ב'\דוטנט\dotnet2\dotnet2\obj\Debug\net8.0\staticwebassets\msbuild.build.dotnet2.props
+C:\Users\user1\Desktop\שנה ב'\דוטנט\dotnet2\dotnet2\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.dotnet2.props
+C:\Users\user1\Desktop\שנה ב'\דוטנט\dotnet2\dotnet2\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.dotnet2.props
+C:\Users\user1\Desktop\שנה ב'\דוטנט\dotnet2\dotnet2\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\user1\Desktop\שנה ב'\דוטנט\dotnet2\dotnet2\obj\Debug\net8.0\scopedcss\bundle\dotnet2.styles.css
+C:\Users\user1\Desktop\שנה ב'\דוטנט\dotnet2\dotnet2\obj\Debug\net8.0\dotnet2.csproj.Up2Date
+C:\Users\user1\Desktop\שנה ב'\דוטנט\dotnet2\dotnet2\obj\Debug\net8.0\dotnet2.dll
+C:\Users\user1\Desktop\שנה ב'\דוטנט\dotnet2\dotnet2\obj\Debug\net8.0\refint\dotnet2.dll
+C:\Users\user1\Desktop\שנה ב'\דוטנט\dotnet2\dotnet2\obj\Debug\net8.0\dotnet2.pdb
+C:\Users\user1\Desktop\שנה ב'\דוטנט\dotnet2\dotnet2\obj\Debug\net8.0\dotnet2.genruntimeconfig.cache
+C:\Users\user1\Desktop\שנה ב'\דוטנט\dotnet2\dotnet2\obj\Debug\net8.0\ref\dotnet2.dll
+C:\Users\user1\Desktop\שנה ב'\דוטנט\dotnet2\server\dotnet2\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\user1\Desktop\שנה ב'\דוטנט\dotnet2\server\dotnet2\bin\Debug\net8.0\appsettings.json
+C:\Users\user1\Desktop\שנה ב'\דוטנט\dotnet2\server\dotnet2\bin\Debug\net8.0\dotnet2.exe
+C:\Users\user1\Desktop\שנה ב'\דוטנט\dotnet2\server\dotnet2\bin\Debug\net8.0\dotnet2.deps.json
+C:\Users\user1\Desktop\שנה ב'\דוטנט\dotnet2\server\dotnet2\bin\Debug\net8.0\dotnet2.runtimeconfig.json
+C:\Users\user1\Desktop\שנה ב'\דוטנט\dotnet2\server\dotnet2\bin\Debug\net8.0\dotnet2.dll
+C:\Users\user1\Desktop\שנה ב'\דוטנט\dotnet2\server\dotnet2\bin\Debug\net8.0\dotnet2.pdb
+C:\Users\user1\Desktop\שנה ב'\דוטנט\dotnet2\server\dotnet2\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\user1\Desktop\שנה ב'\דוטנט\dotnet2\server\dotnet2\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\user1\Desktop\שנה ב'\דוטנט\dotnet2\server\dotnet2\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\user1\Desktop\שנה ב'\דוטנט\dotnet2\server\dotnet2\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\user1\Desktop\שנה ב'\דוטנט\dotnet2\server\dotnet2\obj\Debug\net8.0\dotnet2.csproj.AssemblyReference.cache
+C:\Users\user1\Desktop\שנה ב'\דוטנט\dotnet2\server\dotnet2\obj\Debug\net8.0\dotnet2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user1\Desktop\שנה ב'\דוטנט\dotnet2\server\dotnet2\obj\Debug\net8.0\dotnet2.AssemblyInfoInputs.cache
+C:\Users\user1\Desktop\שנה ב'\דוטנט\dotnet2\server\dotnet2\obj\Debug\net8.0\dotnet2.AssemblyInfo.cs
+C:\Users\user1\Desktop\שנה ב'\דוטנט\dotnet2\server\dotnet2\obj\Debug\net8.0\dotnet2.csproj.CoreCompileInputs.cache
+C:\Users\user1\Desktop\שנה ב'\דוטנט\dotnet2\server\dotnet2\obj\Debug\net8.0\dotnet2.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\user1\Desktop\שנה ב'\דוטנט\dotnet2\server\dotnet2\obj\Debug\net8.0\dotnet2.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\user1\Desktop\שנה ב'\דוטנט\dotnet2\server\dotnet2\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\user1\Desktop\שנה ב'\דוטנט\dotnet2\server\dotnet2\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\user1\Desktop\שנה ב'\דוטנט\dotnet2\server\dotnet2\obj\Debug\net8.0\staticwebassets\msbuild.dotnet2.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\user1\Desktop\שנה ב'\דוטנט\dotnet2\server\dotnet2\obj\Debug\net8.0\staticwebassets\msbuild.build.dotnet2.props
+C:\Users\user1\Desktop\שנה ב'\דוטנט\dotnet2\server\dotnet2\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.dotnet2.props
+C:\Users\user1\Desktop\שנה ב'\דוטנט\dotnet2\server\dotnet2\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.dotnet2.props
+C:\Users\user1\Desktop\שנה ב'\דוטנט\dotnet2\server\dotnet2\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\user1\Desktop\שנה ב'\דוטנט\dotnet2\server\dotnet2\obj\Debug\net8.0\scopedcss\bundle\dotnet2.styles.css
+C:\Users\user1\Desktop\שנה ב'\דוטנט\dotnet2\server\dotnet2\obj\Debug\net8.0\dotnet2.csproj.Up2Date
+C:\Users\user1\Desktop\שנה ב'\דוטנט\dotnet2\server\dotnet2\obj\Debug\net8.0\dotnet2.dll
+C:\Users\user1\Desktop\שנה ב'\דוטנט\dotnet2\server\dotnet2\obj\Debug\net8.0\refint\dotnet2.dll
+C:\Users\user1\Desktop\שנה ב'\דוטנט\dotnet2\server\dotnet2\obj\Debug\net8.0\dotnet2.pdb
+C:\Users\user1\Desktop\שנה ב'\דוטנט\dotnet2\server\dotnet2\obj\Debug\net8.0\dotnet2.genruntimeconfig.cache
+C:\Users\user1\Desktop\שנה ב'\דוטנט\dotnet2\server\dotnet2\obj\Debug\net8.0\ref\dotnet2.dll

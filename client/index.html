@@ -1,0 +1,225 @@
+<!-- <html lang='en'>
+
+<head>
+  <meta charset='utf-8' />
+  <script src='https://cdn.jsdelivr.net/npm/fullcalendar@6.1.19/index.global.min.js'></script>
+
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+
+</head>
+
+<body>
+  <h2>הוספת אירוע</h2>
+  <input type="text" id="eventTitle" placeholder="כותרת האירוע">
+  <input type="date" id="eventDate">
+  <button id="addEventBtn">הוסף אירוע</button>
+
+  <h2>מחיקת אירוע</h2>
+  <button id="deletEventBtn">מחק אירוע</button>
+
+  <div id="radioContainer"></div>
+
+  <h2>עדכון אירוע</h2>
+  <input type="text" id="eventTitle5" placeholder="כותרת האירוע">
+  <input type="date" id="eventDate5">
+  <button id="updatingEventBtn">עדכון אירוע</button>
+  <button id="updatingEventBtn777777">2עדכון אירוע</button>
+
+  <div id="radioContainer2"></div>
+
+
+
+  <div id='calendar'></div>
+  <script src="server.js"></script>
+</body>
+
+</html>
+ -->
+<!-- 
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ניהול אירועים - My Calendar</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
+
+  <script src="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.19/index.global.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+
+  <style>
+    body {
+      font-family: 'Assistant', sans-serif;
+      background-color: #f4f7f6;
+      margin: 0;
+      padding-bottom: 50px;
+    }
+
+    .header-section {
+      background: #2c3e50;
+      color: white;
+      padding: 30px 0;
+      margin-bottom: 30px;
+      border-bottom: 5px solid #3498db;
+    }
+
+    /* תיקון קריטי: מוודא שלוח השנה מקבל גובה ומוצג */
+    #calendar {
+      background: white;
+      padding: 15px;
+      border-radius: 10px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+      height: 650px !important;
+      /* גובה קבוע ומוגדר היטב */
+      display: block !important;
+      opacity: 1 !important;
+    }
+
+    .card {
+      border: none;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+      margin-bottom: 20px;
+    }
+
+    .card-title {
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: #2c3e50;
+      margin-bottom: 15px;
+    }
+
+    .btn-custom {
+      font-weight: 600;
+      border-radius: 5px;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="header-section text-center">
+    <h2>מערכת ניהול אירועים</h2>
+    <p>ארגון זמן בצורה חכמה ומעוצבת</p>
+  </div>
+
+  <div class="container">
+    <div class="row">
+
+      <div class="col-lg-8 order-lg-1">
+        <div id='calendar'></div>
+      </div>
+
+      <div class="col-lg-4 order-lg-2">
+
+        <div class="card p-3">
+          <h5 class="card-title">➕ הוספת אירוע</h5>
+          <input type="text" class="form-control mb-2" id="eventTitle" placeholder="כותרת">
+          <input type="date" class="form-control mb-2" id="eventDate">
+          <button id="addEventBtn" class="btn btn-success w-100 btn-custom">שמור בלוח</button>
+        </div>
+
+        <div class="card p-3">
+          <h5 class="card-title">📝 עדכון אירוע</h5>
+          <div id="radioContainer2" class="mb-2 p-2 bg-light rounded small"></div>
+          <input type="text" class="form-control mb-2" id="eventTitle5" placeholder="כותרת חדשה">
+          <input type="date" class="form-control mb-2" id="eventDate5">
+          <button id="updatingEventBtn" class="btn btn-primary w-100 btn-custom">עדכן נתונים</button>
+        </div>
+
+        <div class="card p-3 border-danger">
+          <h5 class="card-title text-danger">🗑️ מחיקת אירוע</h5>
+          <div id="radioContainer" class="mb-2 p-2 bg-light rounded small"></div>
+          <button id="deletEventBtn" class="btn btn-danger w-100 btn-custom">מחק מהמערכת</button>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <script src="server.js"></script>
+</body>
+
+</html> -->
+
+
+
+
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ניהול אירועים - My Calendar</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;600&display=swap" rel="stylesheet">
+  
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
+
+  <script src="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.19/index.global.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+
+  <style>
+    body { font-family: 'Assistant', sans-serif; background-color: #f4f7f6; margin: 0; padding-bottom: 50px; }
+    .header-section { background: #2c3e50; color: white; padding: 25px 0; margin-bottom: 30px; border-bottom: 5px solid #3498db; }
+    #calendar { background: white; padding: 15px; border-radius: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); min-height: 650px; margin-bottom: 20px; }
+    .card { border: none; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,0.05); margin-bottom: 20px; }
+    .card-title { font-size: 1.1rem; font-weight: 600; color: #2c3e50; margin-bottom: 15px; }
+    .btn-custom { font-weight: 600; border-radius: 5px; margin-top: 5px; }
+    #radioContainer, #radioContainer2 { background: #f8f9fa; padding: 10px; border-radius: 8px; max-height: 150px; overflow-y: auto; border: 1px solid #eee; }
+  </style>
+</head>
+
+<body>
+
+  <div class="header-section text-center">
+    <h2>מערכת ניהול אירועים</h2>
+    <p>ארגון זמן בצורה חכמה ומעוצבת</p>
+  </div>
+
+  <div class="container">
+    <div class="row">
+      
+      <div class="col-lg-8">
+        <div id='calendar'></div>
+      </div>
+
+      <div class="col-lg-4">
+        
+        <div class="card p-3">
+          <h5 class="card-title">➕ הוספת אירוע</h5>
+          <input type="text" id="eventTitle" class="form-control mb-2" placeholder="כותרת האירוע">
+          <input type="date" id="eventDate" class="form-control mb-2">
+          <button id="addEventBtn" class="btn btn-success w-100 btn-custom">הוסף אירוע</button>
+        </div>
+
+        <div class="card p-3">
+          <h5 class="card-title">🗑️ מחיקת אירוע</h5>
+          <div id="radioContainer" class="mb-2"></div>
+          <button id="deletEventBtn" class="btn btn-danger w-100 btn-custom">מחק אירוע</button>
+        </div>
+
+        <div class="card p-3">
+          <h5 class="card-title">📝 עדכון אירוע</h5>
+          <div id="radioContainer2" class="mb-2"></div>
+          <input type="text" id="eventTitle5" class="form-control mb-2" placeholder="כותרת האירוע">
+          <input type="date" id="eventDate5" class="form-control mb-2">
+          <div class="d-flex gap-1">
+            <button id="updatingEventBtn" class="btn btn-primary btn-sm flex-grow-1 btn-custom">עדכון אירוע</button>
+            <button id="updatingEventBtn777777" class="btn btn-outline-primary btn-sm flex-grow-1 btn-custom">2עדכון אירוע</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <script src="server.js"></script>
+</body>
+</html>
